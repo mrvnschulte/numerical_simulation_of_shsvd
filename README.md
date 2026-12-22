@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25518603.svg)](https://doi.org/10.5281/zenodo.25518603)
 [![Tests](https://github.com/mrvnschulte/numerical_simulation_of_shsvd/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/mrvnschulte/numerical_simulation_of_shsvd/actions/workflows/tests.yml)
 [![codecov](https://codecov.io/gh/mrvnschulte/numerical_simulation_of_shsvd/branch/master/graph/badge.svg)](https://codecov.io/gh/mrvnschulte/numerical_simulation_of_shsvd)
 [![Documentation](https://img.shields.io/badge/documentation-GitHub%20Pages-blue)](https://mrvnschulte.github.io/numerical_simulation_of_shsvd/)
@@ -369,6 +370,8 @@ corresponding module docstrings.
 If you use this software in your research, please cite:
 
 [Citation will be added upon publication]
+
+Schulte, M. (2026). *Numerical Simulation of SHSVD: Version 1.0* (Version v1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25518603
 
 ## License
 
