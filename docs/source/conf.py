@@ -15,8 +15,8 @@ project = 'Numerical Simulation of SHSVD'
 copyright = '2026, Marvin Schulte'
 author = 'Marvin Schulte'
 
-version = '0.2.0'
-release = '0.2.0'
+version = '1.0'
+release = '1.0'
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
