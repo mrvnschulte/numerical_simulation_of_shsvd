@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "numerical_simulation_of_shsvd"
-version = "0.2.0"
+version = "1.0"
 description = "Numerical solvers for stochastic hybrid systems of variable dimension"
 readme = "README.md"
 authors = [
